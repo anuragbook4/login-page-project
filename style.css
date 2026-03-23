@@ -1162,45 +1162,130 @@ label {
 
 /* ============ RESPONSIVE ============ */
 @media (max-width: 480px) {
+    body {
+        padding: 15px 0;
+    }
+
     .container {
         max-width: 100%;
+        padding: 20px 15px;
     }
 
     .auth-card {
-        padding: 30px 20px;
-        border-radius: 16px;
+        padding: 35px 25px;
+        border-radius: 18px;
+    }
+
+    .logo-box {
+        width: 60px;
+        height: 60px;
+        font-size: 28px;
     }
 
     .card-header h1 {
-        font-size: 24px;
+        font-size: 26px;
+        margin-bottom: 10px;
     }
 
     .card-header p {
-        font-size: 13px;
+        font-size: 14px;
     }
 
     .toggle-container {
-        margin-bottom: 20px;
+        margin-bottom: 25px;
+        gap: 8px;
     }
 
     .toggle-btn {
-        padding: 10px 15px;
-        font-size: 12px;
+        padding: 12px 16px;
+        font-size: 13px;
+        font-weight: 600;
+    }
+
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+    label {
+        font-size: 13px;
+        margin-bottom: 8px;
     }
 
     .input-field {
-        padding: 12px 14px 12px 40px;
-        font-size: 13px;
+        padding: 14px 16px 14px 45px;
+        font-size: 15px;
+        border-radius: 12px;
+    }
+
+    .input-icon {
+        font-size: 17px;
+    }
+
+    .password-toggle {
+        font-size: 17px;
+        right: 14px;
     }
 
     .form-options {
         flex-direction: column;
         gap: 12px;
         align-items: flex-start;
+        margin-bottom: 20px;
+        font-size: 14px;
+    }
+
+    .remember-me {
+        gap: 10px;
+    }
+
+    .forgot-password {
+        font-size: 14px;
     }
 
     .submit-btn {
-        padding: 12px;
+        padding: 14px;
+        font-size: 15px;
+        font-weight: 600;
+        border-radius: 12px;
+    }
+
+    .divider {
+        margin: 25px 0;
+        font-size: 13px;
+    }
+
+    .social-login {
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+
+    .social-btn {
+        padding: 14px;
+        font-size: 20px;
+    }
+
+    .auth-footer {
+        font-size: 15px;
+        margin-top: 15px;
+    }
+
+    .terms-check {
+        gap: 10px;
+        margin-bottom: 20px;
         font-size: 14px;
+    }
+
+    .password-strength {
+        margin-top: 8px;
+        font-size: 12px;
+    }
+
+    .strength-bar {
+        margin-bottom: 6px;
+    }
+
+    .error-message {
+        font-size: 13px;
+        margin-top: 6px;
     }
 }
